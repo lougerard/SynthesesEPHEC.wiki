@@ -15,5 +15,10 @@ Infrastructure réseau avancé : https://www.sharelatex.com/3499111532kzvhndggdr
 
 ### Projets/Présentations orales 
 
+Approche de l'entreprise : https://www.sharelatex.com/read/jvkrctppjyts
+
+Antropologie : https://www.sharelatex.com/read/dtpdhhxwbrwr
+
+Électron. digitale & analyse signaux (projet) : https://www.sharelatex.com/read/kvpcmdsgthxs
 
 ## 3TL
