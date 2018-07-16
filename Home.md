@@ -1,4 +1,4 @@
-Welcome to the SynthesesEPHEC wiki! Si il y a un problème d'accès à l'un ou l'autre lien, n'hésitez pas à contacter le propriétaire.
+Bienvenu sur le wiki "SynthesesEPHEC" ! Si il y a un problème d'accès à l'un ou l'autre lien, n'hésitez pas à contacter le propriétaire.
 
 ## TEMPLATE
 
