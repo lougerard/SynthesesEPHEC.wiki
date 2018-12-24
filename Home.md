@@ -25,3 +25,21 @@ Antropologie : https://www.sharelatex.com/read/dtpdhhxwbrwr
 Électron. digitale & analyse signaux (projet) : https://www.sharelatex.com/read/kvpcmdsgthxs
 
 ## 3TL
+
+### Synthèses sharelatex/overleaf 
+
+Gestion de projet avancée : https://www.sharelatex.com/5715571778tfdtvbyswvpc 
+
+Sécurité réseaux théorie : https://fr.overleaf.com/8748966621jwwxqzgqcsxv
+
+Sécurité réseaux pratique : https://fr.overleaf.com/5598874488fndcfqjvvjpt
+
+Administration des réseaux pratique : https://fr.overleaf.com/9776299248gngxxdthnpnp
+
+Administration des réseau théorique : actuellement synthèse drive TI
+
+Droit : exam a cours ouvert
+
+Traitement de signal : none
+
+Bases de données avancées : none
