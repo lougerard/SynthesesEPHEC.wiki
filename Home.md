@@ -43,3 +43,9 @@ Droit : exam a cours ouvert
 Traitement de signal : none
 
 Bases de données avancées : none
+
+### Projets/Présentations orales 
+
+Projet d'intégration rapport : https://fr.overleaf.com/read/zdgrykqndnct
+
+Projet d'intégration slide : https://fr.overleaf.com/read/crsgnsbgtpnd
