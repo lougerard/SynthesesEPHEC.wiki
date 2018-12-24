@@ -40,9 +40,9 @@ Administration des réseaux théorique : actuellement synthèse drive TI
 
 Droit : exam a cours ouvert
 
-Traitement de signal : none
+Traitement de signal : -
 
-Bases de données avancées : none
+Bases de données avancées : -
 
 ### Projets/Présentations orales 
 
