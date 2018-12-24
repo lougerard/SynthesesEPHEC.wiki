@@ -36,7 +36,7 @@ Sécurité réseaux pratique : https://fr.overleaf.com/5598874488fndcfqjvvjpt
 
 Administration des réseaux pratique : https://fr.overleaf.com/9776299248gngxxdthnpnp
 
-Administration des réseau théorique : actuellement synthèse drive TI
+Administration des réseaux théorique : actuellement synthèse drive TI
 
 Droit : exam a cours ouvert
 
